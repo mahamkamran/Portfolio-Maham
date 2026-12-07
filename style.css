@@ -885,7 +885,7 @@ button:focus-visible,
 .nav-links a:hover::after{ transform: scaleX(1); }
 
 /* Generous, consistent vertical rhythm between major sections */
-#about, #research, #journey, #contact{ padding-top: 2.4rem; padding-bottom: 2.4rem; }
+#about, #research, #publications, #journey, #contact{ padding-top: 2.4rem; padding-bottom: 2.4rem; }
 
 /* Hero focus/expertise chips */
 .hero-focus{
@@ -1072,7 +1072,7 @@ body.dark-mode .focus-chip{ color: var(--accent-strong); }
     page-break-inside: avoid;
   }
   h1, h2, h3{ break-after: avoid; page-break-after: avoid; }
-  #about, #research, #journey, #contact{ padding-top:1rem !important; padding-bottom:1rem !important; }
+  #about, #research, #publications, #journey, #contact{ padding-top:1rem !important; padding-bottom:1rem !important; }
 
   /* Keep hero media a sensible size on paper */
   .hero-photo{ max-width:240px !important; }
@@ -1159,4 +1159,78 @@ body.lightbox-open{ overflow: hidden; }
 
 @media print{
   .lightbox{ display: none !important; }
+}
+
+
+/* ===================== PUBLICATIONS & PRESENTATIONS ===================== */
+.pub-tabs{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  margin: 1rem 0 0.2rem;
+  border-bottom: 1px solid var(--border);
+}
+.pub-tab{
+  font-family: var(--font-display);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--text-soft);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;            /* active underline sits on the divider */
+  padding: 0.5rem 0.1rem;
+  cursor: pointer;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+.pub-tab:hover{ color: var(--text); }
+.pub-tab[aria-selected="true"]{
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+.pub-tab:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.pub-panel[hidden]{ display: none; }
+.pub-panel:focus-visible{ outline: none; }
+
+.pub-year{
+  display: grid;
+  grid-template-columns: 4.2rem minmax(0, 1fr);
+  gap: 0 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.pub-year:last-child{ border-bottom: 0; }
+.pub-year__label{
+  font-size: var(--fs-body);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text);
+  margin: 0;
+}
+
+.pub-list{ list-style: none; margin: 0; padding: 0; min-width: 0; }
+.pub-item{ padding: 0.55rem 0; }
+.pub-item:first-child{ padding-top: 0; }
+.pub-item:last-child{ padding-bottom: 0; }
+.pub-item + .pub-item{ border-top: 1px solid var(--border); }
+
+.pub-item p{ margin: 0; font-size: var(--fs-body); line-height: 1.45; }
+.pub-title{ font-weight: 600; color: var(--text); }
+.pub-authors{ color: var(--text-muted); margin-top: 0.1rem !important; }
+.pub-me{ color: var(--text); font-weight: 700; }
+.pub-meta{ color: var(--text-soft); margin-top: 0.1rem !important; }
+.pub-sep{ margin: 0 0.45rem; color: var(--text-soft); }
+.pub-meta a{
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.pub-meta a:hover{ color: var(--text-soft); }
+
+@media print{
+  .pub-panel[hidden]{ display: block !important; }
+  .pub-tabs{ display: none !important; }
 }
