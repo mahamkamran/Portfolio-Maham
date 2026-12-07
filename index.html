@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="stylesheet" href="style.css?v=25" />
-  <link rel="stylesheet" href="mediaqueries.css?v=25" />
+  <link rel="stylesheet" href="style.css?v=27" />
+  <link rel="stylesheet" href="mediaqueries.css?v=27" />
 </head>
 
 <body>
@@ -54,19 +54,25 @@
         <div class="hero-photo">
           <img src="./assets/main-pic.jpeg" alt="Maham portrait" loading="lazy" />
         </div>
+
+        <div class="btn-container">
+          <button class="btn btn-color-2" onclick="window.open('./assets/Resume_Maham.pdf')">Download CV</button>
+          <button class="btn btn-color-1" onclick="location.href='#contact'">Contact Info</button>
+        </div>
+
+        <div id="socials-container">
+          <a href="https://www.linkedin.com/in/mahamkamran/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <img src="./assets/linkedin.png" class="icon" alt="LinkedIn" />
+          </a>
+          <img src="./assets/google-scholar.png" class="icon" alt="Google Scholar"
+               onclick="location.href='https://scholar.google.ca/citations?hl=en&user=F8p0WtsAAAAJ'" />
+        </div>
       </div>
 
       <div class="hero-right">
         <p class="section__text__p1">Hi, I'm</p>
         <h1 class="title">Maham Kamran</h1>
         <p class="section__text__p2">Mechanical Engineer | Computational Fluid Dynamics &amp; Multiphysics</p>
-        <div class="hero-focus">
-          <span class="focus-chip">Computational Fluid Dynamics</span>
-          <span class="focus-chip">Fluid–Structure Interactions</span>
-          <span class="focus-chip">Thermal-Fluid Systems</span>
-          <span class="focus-chip">Bio-Inspired Engineering</span>
-        </div>
-
         <!-- ===================== HERO TREE (CLICKABLE) ===================== -->
         <div class="logo-tree" aria-label="Career and education tree">
 
@@ -115,20 +121,11 @@
             </a>
           </div>
         </div>
-
-        <div class="btn-container">
-          <button class="btn btn-color-2" onclick="window.open('./assets/Resume_Maham.pdf')">Download CV</button>
-          <button class="btn btn-color-1" onclick="location.href='#contact'">Contact Info</button>
-        </div>
-
-        <div id="socials-container">
-          <a href="https://www.linkedin.com/in/mahamkamran/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
-            <img src="./assets/linkedin.png" class="icon" alt="LinkedIn" />
-          </a>
-          <img src="./assets/github.png" class="icon" alt="GitHub"
-               onclick="location.href='https://github.com/mahamkamran'" />
-          <img src="./assets/google-scholar.png" class="icon" alt="Google Scholar"
-               onclick="location.href='https://scholar.google.ca/citations?hl=en&user=F8p0WtsAAAAJ'" />
+        <div class="hero-focus">
+          <span class="focus-chip">Computational Fluid Dynamics</span>
+          <span class="focus-chip">Fluid–Structure Interactions</span>
+          <span class="focus-chip">Thermal-Fluid Systems</span>
+          <span class="focus-chip">Bio-Inspired Engineering</span>
         </div>
       </div>
     </div>
