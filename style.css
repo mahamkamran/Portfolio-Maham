@@ -476,15 +476,18 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
 
 .about-layout{
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-  gap: 3rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));   /* equal 50:50 columns */
+  gap: 2.5rem;
   align-items: start;          /* both columns start at the same top edge */
-  margin-top: 1.4rem;
+  margin-top: 1.2rem;
 }
 
+/* Slightly smaller, tighter type inside this section only */
+#about{ --fs-body: 0.86rem; }
+
 .about-text{ min-width: 0; }
-.about-main .justify{ hyphens: auto; -webkit-hyphens: auto; }
-.about-text p{ margin-bottom: 0.8rem; line-height: 1.55; font-size: var(--fs-body); }
+.about-main .justify{ text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+.about-text p{ margin-bottom: 0.65rem; line-height: 1.5; font-size: var(--fs-body); }
 
 
 /* ===================== EDUCATION / ACADEMIC BACKGROUND ===================== */
@@ -494,7 +497,7 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
   padding-bottom: 0.28rem;
   border-bottom: 1px solid var(--border);
 }
-.about-side .academic-heading:not(:first-child){ margin-top: 1.4rem; }   /* Selected Achievements under Academic Background */
+.about-side .academic-heading:not(:first-child){ margin-top: 0.9rem; }   /* Selected Achievements under Academic Background */
 
 .education-wrapper{
   margin-top: 0;
@@ -502,38 +505,28 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
 }
 
 .edu-box{
-  display:flex;
-  gap: 1rem;
-  padding: 0.65rem 0;
-  align-items:flex-start;
+  padding: 0.55rem 0;
 }
 
-.edu-left{
-  width: 9.5rem;              /* wide enough for a date range on ONE line */
-  display:flex;
-  flex-direction: column;     /* stack logo + timeline */
-  align-items: center;        /* logo and date share one centre line */
-  justify-content: flex-start;
-  gap: 0.3rem;                /* spacing between logo and timeline */
-  flex: 0 0 auto;
+.edu-head{
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.2rem;
 }
 
 .edu-logo{
-  width: 48px;
-  height: 48px;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
   object-fit: contain;
-}
-
-.edu-right{
-  flex: 1;
-  min-width: 0;
 }
 
 /* One spacing system for both entries (specific enough to beat the shared About paragraph rules) */
 .education-wrapper .edu-title,
 .education-wrapper .edu-degree,
-.education-wrapper .edu-detail,
-.education-wrapper .edu-duration{
+.education-wrapper .edu-meta,
+.education-wrapper .edu-detail{
   margin: 0;
   line-height: 1.4;
 }
@@ -541,31 +534,29 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
 .edu-title{
   font-size: var(--fs-subhead);
 }
-.education-wrapper .edu-title{ margin-bottom: 0.15rem; }
 
 .edu-degree{
   font-size: var(--fs-body);
   color: var(--text-muted);
 }
-.education-wrapper .edu-degree{ margin-bottom: 0.4rem; }   /* degree -> thesis */
+
+.edu-meta{
+  font-size: var(--fs-body);
+  color: var(--text-muted);
+}
+.education-wrapper .edu-meta{ margin: 0.15rem 0 0.3rem; }   /* degree -> date | grade -> thesis */
+.edu-duration{ color: var(--text-soft); }
+.edu-sep{ margin: 0 0.5rem; color: var(--text-soft); }
 
 .edu-detail{
   font-size: var(--fs-body);
-}
-.education-wrapper .edu-detail + .edu-detail{ margin-top: 0.2rem; }   /* thesis -> grade */
-
-.edu-duration{
-  font-size: var(--fs-meta);
-  color: var(--text-soft);
-  text-align: center;
-  white-space: nowrap;        /* never wrap a date range */
 }
 
 .edu-btn-row{
   display:flex;
   gap: 0.5rem;
   flex-wrap: wrap;
-  margin-top: 0.5rem;
+  margin-top: 0.45rem;
 }
 .edu-btn-row:not(:has(a)){ display: none; }   /* no empty gap when an entry has no buttons */
 
@@ -998,8 +989,8 @@ body.dark-mode .focus-chip{ color: var(--accent-strong); }
 .section-divider{ border-top-color: var(--border); }
 
 /* Research-interest list in About */
-.interest-list{ margin: 0 0 0.9rem 1.1rem; font-size: var(--fs-body); line-height: 1.55; color: var(--text-muted); }
-.interest-list li{ margin-bottom: 0.15rem; }
+.interest-list{ margin: 0 0 0.6rem 1.1rem; font-size: var(--fs-body); line-height: 1.45; color: var(--text-muted); }
+.interest-list li{ margin-bottom: 0.1rem; }
 .interest-label{ font-weight: 600; color: var(--text); margin-bottom: 0.2rem !important; }
 
 /* Professor links in About body copy: underlined, regular weight */
