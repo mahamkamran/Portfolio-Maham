@@ -11,8 +11,7 @@
   .hero-left{ width: min(520px, 100%); margin: 0 auto; }
   .hero-photo{ max-width: 520px; }
 
-  .about-layout{ flex-direction: column; }
-  .about-image{ justify-content:center; }
+  .about-layout{ grid-template-columns: 1fr; gap: 1.6rem; }
 
   .solar-system{ margin: 1.6rem auto 0.5rem; }
 

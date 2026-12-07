@@ -84,9 +84,6 @@ body.dark-mode .branch-right{
 body.dark-mode .hero-photo{
   border-color: rgba(255,255,255,0.12);
 }
-body.dark-mode .about-pic{
-  border-color: rgba(255,255,255,0.12);
-}
 body.dark-mode .menu-links{
   box-shadow: 0 12px 30px rgba(0,0,0,0.35);
 }
@@ -478,33 +475,29 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
 #about{ padding: 0.5rem 0 1.2rem; }
 
 .about-layout{
-  display:flex;
-  gap: 2rem;
-  align-items:flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 3rem;
+  align-items: start;          /* both columns start at the same top edge */
   margin-top: 1.4rem;
 }
 
-.about-text{ flex: 1.2; }
+.about-text{ min-width: 0; }
+.about-main .justify{ hyphens: auto; -webkit-hyphens: auto; }
 .about-text p{ margin-bottom: 0.8rem; line-height: 1.55; font-size: var(--fs-body); }
 
-.about-image{ flex: 0.8; display:flex; justify-content:flex-end; }
-.about-pic{
-  width: min(340px, 100%);
-  border-radius: 16px;
-  border: 1px solid var(--border);
-  box-shadow: 0 10px 26px var(--shadow);
-}
 
 /* ===================== EDUCATION / ACADEMIC BACKGROUND ===================== */
 .academic-heading{
-  margin-top: 0.7rem;
+  margin: 0 0 0.7rem;
   font-size: var(--fs-subhead);
   padding-bottom: 0.28rem;
   border-bottom: 1px solid var(--border);
 }
+.about-side .academic-heading:not(:first-child){ margin-top: 1.4rem; }   /* Selected Achievements under Academic Background */
 
 .education-wrapper{
-  margin-top: 0.8rem;
+  margin-top: 0;
   width: 100%;
 }
 
@@ -1078,7 +1071,7 @@ body.dark-mode .focus-chip{ color: var(--accent-strong); }
   a{ color:#000 !important; }
 
   /* Keep logical blocks from splitting across pages */
-  .research-box, .edu-box, .tree-node, .about-image,
+  .research-box, .edu-box, .tree-node,
   .solar-system, .contact-info-upper-container{
     break-inside: avoid;
     page-break-inside: avoid;
@@ -1088,7 +1081,6 @@ body.dark-mode .focus-chip{ color: var(--accent-strong); }
 
   /* Keep hero media a sensible size on paper */
   .hero-photo{ max-width:240px !important; }
-  .about-pic{ width:min(240px,100%) !important; }
 
   /* Keep the research list compact (small thumbnail + text), not full-width */
   .research-box{

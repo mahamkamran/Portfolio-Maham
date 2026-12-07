@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="stylesheet" href="style.css?v=27" />
-  <link rel="stylesheet" href="mediaqueries.css?v=27" />
+  <link rel="stylesheet" href="style.css?v=29" />
+  <link rel="stylesheet" href="mediaqueries.css?v=29" />
 </head>
 
 <body>
@@ -136,21 +136,11 @@
   <!-- ===================== ABOUT ===================== -->
     <section id="about" class="container">
   <p class="section__text__p1">Get To Know More</p>
-  <!-- <h1 class="title">About Me</h1> -->
 
-  <!-- Text LEFT, Image RIGHT -->
+  <!-- Two columns: About Me (left) | Academic Background + Selected Achievements (right) -->
   <div class="about-layout">
-    <div class="about-text">
-      <p class="interest-label">Selected Achievements</p>
-      <ul class="interest-list achievement-list">
-        <li><strong>Editor’s Pick</strong> — Physics of Fluids, AIP Publishing</li>
-        <li><strong>President’s Award</strong> — Lakehead University, awarded for contributions to the University</li>
-        <li><strong>First Place, Gallery of Science and Technology</strong> — CSME 2026</li>
-        <li><strong>Best Oral Presentation Award</strong> — SESBASS 2025</li>
-        <li><strong>Mitacs Globalink Research Award</strong> — Canada–USA Research Collaboration</li>
-      </ul>
-
-      <p class="interest-label">About Me</p>
+    <div class="about-text about-main">
+      <h2 class="academic-heading">About Me</h2>
       <p class="justify">
         I am a Mechanical Engineer specializing in Computational Fluid Dynamics and
         Multiphysics, with over 3.5 years of combined research and industry experience. My expertise spans
@@ -168,7 +158,9 @@
         conference contributions, and research awards.
       </p>
 
-      <!-- ✅ ACADEMIC BACKGROUND MOVED HERE (below 3rd paragraph) -->
+    </div>
+
+    <div class="about-text about-side">
       <h2 class="academic-heading">Academic Background</h2>
 
       <div class="education-wrapper">
@@ -212,11 +204,15 @@
           </div>
         </div>
       </div>
-      <!-- ✅ END ACADEMIC BACKGROUND -->
-    </div>
 
-    <div class="about-image">
-      <img src="./assets/about-pic.jpg" class="about-pic" alt="About Maham" />
+      <h2 class="academic-heading">Selected Achievements</h2>
+      <ul class="interest-list achievement-list">
+        <li><strong>Editor’s Pick</strong> — Physics of Fluids, AIP Publishing</li>
+        <li><strong>President’s Award</strong> — Lakehead University, awarded for contributions to the University</li>
+        <li><strong>First Place, Gallery of Science and Technology</strong> — CSME 2026</li>
+        <li><strong>Best Oral Presentation Award</strong> — SESBASS 2025</li>
+        <li><strong>Mitacs Globalink Research Award</strong> — Canada–USA Research Collaboration</li>
+      </ul>
     </div>
   </div>
 </section>
