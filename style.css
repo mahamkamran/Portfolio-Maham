@@ -1243,3 +1243,9 @@ body.lightbox-open{ overflow: hidden; }
 .news-card img{ width: 100%; aspect-ratio: 3 / 1; height: auto; object-fit: contain; border-radius: 6px; background: #fff; }
 .news-name{ font-weight: 600; font-size: var(--fs-subhead); text-decoration: underline; text-underline-offset: 3px; }
 .news-cap{ font-size: var(--fs-meta); color: #555; }
+
+/* Hero actions: Contact Info + LinkedIn + Scholar in one centred row */
+.hero-actions{ display:flex; align-items:center; justify-content:center; gap:0.9rem; margin-top:1.2rem; flex-wrap:nowrap; }
+.hero-actions .btn-container, .hero-actions #socials-container{ margin-top:0; flex-wrap:nowrap; align-items:center; gap:0.9rem; }
+.hero-actions .btn{ min-height:42px; height:42px; padding:0 1.3rem; white-space:nowrap; display:inline-flex; align-items:center; }
+.hero-actions .icon{ width:42px; height:42px; }
