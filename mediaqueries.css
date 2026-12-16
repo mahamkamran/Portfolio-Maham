@@ -47,4 +47,4 @@
     width: 100%; /* single column for very small phones */
   }
 }
-@media (max-width: 760px){ .news-grid{ grid-template-columns: 1fr; max-width: 420px; } }
+@media (max-width: 760px){ .news-grid{ grid-template-columns: 1fr; } }

@@ -683,7 +683,7 @@ body.dark-mode .stem-lakehead{ background: rgba(255,255,255,0.18); }
 }
 
 /* ===================== RESEARCH ===================== */
-#research{ padding: 0.5rem 0 1.2rem; }
+#projects{ padding: 0.5rem 0 1.2rem; }
 
 .scholar-badge{
   display:flex;
@@ -885,7 +885,7 @@ button:focus-visible,
 .nav-links a:hover::after{ transform: scaleX(1); }
 
 /* Generous, consistent vertical rhythm between major sections */
-#about, #research, #publications, #journey, #contact{ padding-top: 2.4rem; padding-bottom: 2.4rem; }
+#about, #projects, #publications, #journey, #contact{ padding-top: 2.4rem; padding-bottom: 2.4rem; }
 
 /* Hero focus/expertise chips */
 .hero-focus{
@@ -1072,7 +1072,7 @@ body.dark-mode .focus-chip{ color: var(--accent-strong); }
     page-break-inside: avoid;
   }
   h1, h2, h3{ break-after: avoid; page-break-after: avoid; }
-  #about, #research, #publications, #journey, #contact{ padding-top:1rem !important; padding-bottom:1rem !important; }
+  #about, #projects, #publications, #journey, #contact{ padding-top:1rem !important; padding-bottom:1rem !important; }
 
   /* Keep hero media a sensible size on paper */
   .hero-photo{ max-width:240px !important; }
@@ -1236,8 +1236,8 @@ body.lightbox-open{ overflow: hidden; }
 }
 
 /* ===== News & Media ===== */
-.news-desc{ max-width: 860px; margin: 0 auto 1.5rem; text-align: center; font-size: var(--fs-body); line-height: 1.6; }
-.news-grid{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; max-width: 1000px; margin: 0 auto; }
+.news-desc{ max-width: none; margin: 0 0 1.5rem; text-align: left; font-size: var(--fs-body); line-height: 1.6; }
+.news-grid{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; width: 100%; margin: 0; }
 .news-card{ display: flex; flex-direction: column; gap: .35rem; text-decoration: none; color: inherit; border: 1px solid var(--border, #ddd); border-radius: 10px; padding: .6rem .6rem .8rem; text-align: center; transition: box-shadow .2s, transform .2s; }
 .news-card:hover{ box-shadow: 0 4px 14px rgba(0,0,0,.12); transform: translateY(-2px); }
 .news-card img{ width: 100%; aspect-ratio: 3 / 1; height: auto; object-fit: contain; border-radius: 6px; background: #fff; }
