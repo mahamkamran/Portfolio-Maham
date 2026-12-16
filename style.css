@@ -1234,3 +1234,12 @@ body.lightbox-open{ overflow: hidden; }
   .pub-panel[hidden]{ display: block !important; }
   .pub-tabs{ display: none !important; }
 }
+
+/* ===== News & Media ===== */
+.news-desc{ max-width: 860px; margin: 0 auto 1.5rem; text-align: center; font-size: var(--fs-body); line-height: 1.6; }
+.news-grid{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; max-width: 1000px; margin: 0 auto; }
+.news-card{ display: flex; flex-direction: column; gap: .35rem; text-decoration: none; color: inherit; border: 1px solid var(--border, #ddd); border-radius: 10px; padding: .6rem .6rem .8rem; text-align: center; transition: box-shadow .2s, transform .2s; }
+.news-card:hover{ box-shadow: 0 4px 14px rgba(0,0,0,.12); transform: translateY(-2px); }
+.news-card img{ width: 100%; aspect-ratio: 3 / 1; height: auto; object-fit: contain; border-radius: 6px; background: #fff; }
+.news-name{ font-weight: 600; font-size: var(--fs-subhead); text-decoration: underline; text-underline-offset: 3px; }
+.news-cap{ font-size: var(--fs-meta); color: #555; }
